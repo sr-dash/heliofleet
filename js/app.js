@@ -883,9 +883,6 @@ function localize() {
   for (const a of Object.values(ALIGN_KINDS)) { a.label = tr(a.label); a.help = tr(a.help); }
   for (const k of Object.keys(G_LABEL)) G_LABEL[k] = tr(G_LABEL[k]);
   for (const k of Object.keys(KIND_LABEL)) KIND_LABEL[k] = tr(KIND_LABEL[k]);
-  // Search engines index each language at its own address
-  const canon = document.querySelector('link[rel="canonical"]');
-  if (canon) canon.href = `https://sr-dash.github.io/heliofleet/?lang=${lang()}`;
 }
 
 // "Start over" links (title and Moment panel) open a clean page: today's

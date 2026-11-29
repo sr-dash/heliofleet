@@ -25,6 +25,9 @@ export async function loadLang(lang) {
   LANG = lang in LANGUAGES ? lang : 'en';
   document.documentElement.lang = LANG;
   if (LANG === 'en') return;
+  // Search engines index each language at its own address (see the hreflang links)
+  const canon = document.querySelector('link[rel="canonical"]');
+  if (canon) canon.href = `${canon.href.split('?')[0]}?lang=${LANG}`;
   if (LANG === 'hi') {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
