@@ -678,7 +678,7 @@ tbody tr:hover td { background: var(--surface); }
 #ctx-canvas { display: block; width: 100%; aspect-ratio: 1.7; cursor: pointer; }
 .ctx-inst { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
 .ctx-inst label { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; cursor: pointer; }
-.ctx-inst label.empty { opacity: 0.5; }
+.ctx-inst label.empty { opacity: 0.78; }
 .ctx-inst i, .ctx-list i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; flex: none; }
 .ctx-inst small { color: var(--muted); font-family: "IBM Plex Mono", monospace; }
 .ctx-sel { margin: 10px 0 4px; font-size: 14px; }
