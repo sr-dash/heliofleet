@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T19:10:36Z",
+ "generated": "2026-12-02T02:39:01Z",
  "sources": {
   "iris": "LMSAL Heliophysics Coverage Registry",
   "eis": "Hinode/EIS as-run catalogue",
@@ -981,17 +981,19 @@
    "euihri": 45,
    "iris": 274,
    "phihrt": 11,
-   "spice": 16
+   "spice": 156
   },
   "2026-04": {
    "eis": 837,
    "euihri": 30,
-   "iris": 263
+   "iris": 263,
+   "spice": 124
   },
   "2026-05": {
    "dlnirsp": 20,
    "eis": 754,
    "iris": 281,
+   "spice": 100,
    "vbi": 10,
    "visp": 30
   },
@@ -1000,14 +1002,16 @@
    "eis": 641,
    "euihri": 1,
    "iris": 311,
+   "spice": 93,
    "vbi": 72,
-   "visp": 96
+   "visp": 105
   },
   "2026-07": {
    "dlnirsp": 88,
    "eis": 703,
    "euihri": 26,
    "iris": 279,
+   "spice": 122,
    "vbi": 55,
    "visp": 132
   },
@@ -1016,6 +1020,7 @@
    "eis": 672,
    "euihri": 73,
    "iris": 304,
+   "spice": 225,
    "vbi": 3,
    "visp": 9
   },
@@ -1027,11 +1032,15 @@
    "visp": 30
   },
   "2026-10": {
-   "dlnirsp": 98,
-   "eis": 791,
-   "iris": 350,
-   "vbi": 43,
-   "visp": 129
+   "dlnirsp": 106,
+   "eis": 979,
+   "iris": 386,
+   "vbi": 64,
+   "visp": 132
+  },
+  "2026-11": {
+   "eis": 261,
+   "iris": 456
   }
  }
 }
