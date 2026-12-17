@@ -35,13 +35,15 @@ jobs:
       - name: Check the data
         run: python scripts/check_data.py --no-stale
 
-      # The generated stamp changes on every run; commit only real changes
+      # The generated stamp changes on every run; commit only real changes. The file is one line,
+      # so it is compared as JSON without the stamp (git diff -I would ignore the whole line).
       - name: Commit and push
         id: commit
         run: |
           git config user.name "Soumyaranjan Dash"
           git config user.email "sdash@nso.edu"
-          if git diff --quiet -I '"generated"' data/events.json; then
+          git show HEAD:data/events.json > "$RUNNER_TEMP/events-old.json"
+          if python -c 'import json, sys; a, b = (json.load(open(p)) for p in sys.argv[1:]); [d.pop("generated", None) for d in (a, b)]; sys.exit(a != b)' "$RUNNER_TEMP/events-old.json" data/events.json; then
             echo "No new events."
             git checkout data/events.json
             echo "pushed=false" >> "$GITHUB_OUTPUT"
